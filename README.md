@@ -1,8 +1,8 @@
 # UAV-Synthetic-Corruptions
 
-Code for the paper **"Synthetic Corruptions and Real Adverse Conditions in UAV Object Detection: A Reliability Study"** (Journal of Imaging, MDPI).
+Synthetic corruptions as a proxy for real adverse conditions in UAV object detection.
 
-The study asks whether synthetic corruptions are a reliable proxy for real adverse conditions in UAV object detection. Car detectors are trained on daylight UAVDT images, synthetic **night** (low-light) and **fog** corruptions are calibrated on each detector, and performance on the synthetic test sets is compared with performance on the real night and fog test sequences. The repository also covers background false-positive analysis, dataset confounds (altitude, view, object size) and training with synthetic augmentation.
+Car detectors are trained on daylight UAVDT images, synthetic **night** (low-light) and **fog** corruptions are calibrated on each detector, and performance on the synthetic test sets is compared with performance on the real night and fog test sequences. The repository also covers background false-positive analysis, dataset confounds (altitude, view, object size) and training with synthetic augmentation.
 
 Detectors: **YOLO11-L**, **YOLO26-L** and **RT-DETR-L** ([Ultralytics](https://github.com/ultralytics/ultralytics)), three training seeds each.
 
@@ -104,9 +104,8 @@ If you use this code, please cite:
 @article{UAVSyntheticCorruptions,
   title   = {Synthetic Corruptions and Real Adverse Conditions in UAV Object Detection: A Reliability Study},
   author  = {...},
-  journal = {Journal of Imaging},
-  year    = {2026},
-  publisher = {MDPI}
+  journal = {To be announced},
+  year    = {2026}
 }
 ```
 

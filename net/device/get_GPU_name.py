@@ -18,7 +18,7 @@ def get_GPU_name() -> str:
             GPU_name = 'A100'
 
         else:
-            raise ValueError("Invalid GPU device name: '{}' (expected one of [V100, A100])".format(GPU_device_name))
+            GPU_name = GPU_device_name.replace("NVIDIA", "").replace("GeForce", "").replace(" ", "").replace("|", "")
 
     else:
         GPU_name = 'cpu'

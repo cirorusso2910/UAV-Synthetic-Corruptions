@@ -51,7 +51,7 @@ pip install -r requirements.txt
 
 The experiments use **UAVDT** (*The Unmanned Aerial Vehicle Benchmark: Object Detection and Tracking*, Du et al., ECCV 2018), available from the [official website](https://sites.google.com/view/grli-uavdt). The dataset is not redistributed here; download it from the official source and follow its license.
 
-Only the `car` class is used. Sequences are assigned to the daylight training/validation sets and to the daylight, night and fog test sets as described in the paper, with a frame stride of 5 for training. The code expects the following layout:
+Only the `car` class is used. Sequences are assigned to the daylight training/validation sets and to the daylight, night and fog test sets, with a frame stride of 5 for training. The code expects the following layout:
 
 ```
 <UAVDT_ROOT>/
@@ -94,7 +94,7 @@ PYTHONPATH=. python3 Test-Synth-Detector.py --dataset=UAVDT --split=train-daylig
 PYTHONPATH=. python3 script-evaluation/Compare-Real-Synth.py --dataset=UAVDT --split=train-daylight-car-stride5 --seed=0 --condition=night --model=yolo11l --epochs=40
 ```
 
-Available models: `yolo11l`, `yolo26l`, `rtdetr-l`. Every script lists its options with `--help`. The files in `bash/` contain the exact commands used for all models, seeds and conditions in the paper.
+Available models: `yolo11l`, `yolo26l`, `rtdetr-l`. Every script lists its options with `--help`. The files in `bash/` contain the exact commands used for all models, seeds and conditions of the experiments.
 
 ## Citation
 

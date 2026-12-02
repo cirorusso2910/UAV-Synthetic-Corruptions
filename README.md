@@ -103,7 +103,7 @@ If you use this code, please cite:
 ```bibtex
 @article{UAVSyntheticCorruptions,
   title   = {Synthetic Corruptions and Real Adverse Conditions in UAV Object Detection: A Reliability Study},
-  author  = {...},
+  author  = {Russo, Ciro and Snoussi, Hichem and Marrocco, Claudio},
   journal = {To be announced},
   year    = {2026}
 }

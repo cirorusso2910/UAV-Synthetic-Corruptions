@@ -1,0 +1,6 @@
+path: "/path/to/UAVDT/frameworks/ultralytics/train-daylight-car-stride5"
+train: "images/train-daylight"
+val: "images/validation-daylight"
+
+names:
+  0: car

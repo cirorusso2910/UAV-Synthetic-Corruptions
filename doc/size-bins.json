@@ -1,0 +1,9 @@
+{
+  "_note": "size-bin thresholds frozen by the dataset project.",
+  "metric": "bbox_area_px (width * height, absolute pixels)",
+  "bins": {
+    "small": [0, 336],
+    "medium": [336, 918],
+    "large": [918, null]
+  }
+}

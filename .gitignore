@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# Experiment outputs (training runs, predictions, metrics)
+experiments/
+doc/experiments-metrics/
+runs/
+
+# Pretrained / trained weights (downloaded by Ultralytics)
+doc/weights/*
+!doc/weights/.gitkeep
+*.pt
+*.pth
+*.onnx
+
+# Job logs and PID files (nohup)
+/*.txt
+!/requirements.txt
+bash/*.txt
+*.log
+*.pid
+nohup.out
+
+# OS
+.DS_Store
